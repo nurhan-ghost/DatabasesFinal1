@@ -1,4 +1,4 @@
-# Shoe Store Final (Pure HTML Frontend)
+# Shoe Store Final 
 
 ## Run
 Use VS Code Live Server (recommended) on the `client/` folder, or:
